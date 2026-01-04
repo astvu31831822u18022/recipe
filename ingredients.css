@@ -1,0 +1,14 @@
+div>h4{
+    margin-top:1em ;
+    font-size: 2em;
+    color:  hsl(14, 45%, 36%);
+}
+div>ul{
+    padding: 1.5em;
+}
+div>ul>li{
+    margin-top: 1em;
+}
+div>ul>li::marker{
+    color:hsl(14, 45%, 36%);
+}

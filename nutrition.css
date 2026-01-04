@@ -1,0 +1,27 @@
+div>p{
+    margin-top: 1em;
+}
+div>.first{
+    display: flex;
+    padding: 0.5em 2em;
+}
+div>.first>#one{
+    margin-left: 25em;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+div>.first>#two{
+    margin-left: 26em;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+div>.first>#three{
+    margin-left: 25.5em;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+div>.first>#four{
+    margin-left: 27.2em;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
